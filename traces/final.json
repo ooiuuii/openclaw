@@ -1,0 +1,293 @@
+{
+  "commit": "dcd06e598062f2e4d4ad6d461fa67597feb32328",
+  "tree": "255a1636516de5511817556d85209a09fe3bbb38",
+  "parent": "06d71378e18bd9d65b17c1780937c4aa97299894",
+  "note": "All events and captures are from the integrated final commit. Click traces are before/after coordinate conversion, not fabricated before/after code screenshots. Ephemeral paths/URLs are omitted; coordinates, native event targets and DOM rectangles are unchanged.",
+  "cases": [
+    {
+      "name": "dpr1-capped",
+      "geometry": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1
+      },
+      "clickGeometry": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1
+      },
+      "routePixels": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deliveredPixels": {
+        "width": 1200,
+        "height": 675
+      },
+      "center": {
+        "x": 924,
+        "y": 524
+      },
+      "rawHit": "READY",
+      "converted": {
+        "x": 1478,
+        "y": 838
+      },
+      "convertedHit": "HIT",
+      "clicks": [
+        {
+          "x": 924,
+          "y": 524,
+          "target": "BODY",
+          "button": {
+            "x": 1400,
+            "y": 800,
+            "width": 160,
+            "height": 80,
+            "top": 800,
+            "right": 1560,
+            "bottom": 880,
+            "left": 1400
+          }
+        },
+        {
+          "x": 1478,
+          "y": 838,
+          "target": "target",
+          "button": {
+            "x": 1400,
+            "y": 800,
+            "width": 160,
+            "height": 80,
+            "top": 800,
+            "right": 1560,
+            "bottom": 880,
+            "left": 1400
+          }
+        }
+      ],
+      "modelCoordinateText": "[Image returned: 1200x675 pixels.]\n[Viewport: 1920x1080 CSS pixels. For clickCoords, convert from the displayed image: x * 1920 / imageWidth, y * 1080 / imageHeight. Use the displayed image dimensions, not the saved file dimensions.]"
+    },
+    {
+      "name": "dpr1-unscaled",
+      "geometry": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1
+      },
+      "clickGeometry": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1
+      },
+      "routePixels": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deliveredPixels": {
+        "width": 1920,
+        "height": 1080
+      },
+      "center": {
+        "x": 1479,
+        "y": 839
+      },
+      "rawHit": "HIT",
+      "converted": {
+        "x": 1479,
+        "y": 839
+      },
+      "convertedHit": "HIT",
+      "clicks": [
+        {
+          "x": 1479,
+          "y": 839,
+          "target": "target",
+          "button": {
+            "x": 1400,
+            "y": 800,
+            "width": 160,
+            "height": 80,
+            "top": 800,
+            "right": 1560,
+            "bottom": 880,
+            "left": 1400
+          }
+        },
+        {
+          "x": 1479,
+          "y": 839,
+          "target": "target",
+          "button": {
+            "x": 1400,
+            "y": 800,
+            "width": 160,
+            "height": 80,
+            "top": 800,
+            "right": 1560,
+            "bottom": 880,
+            "left": 1400
+          }
+        }
+      ],
+      "modelCoordinateText": "[Image returned: 1920x1080 pixels.]\n[Viewport: 1920x1080 CSS pixels. For clickCoords, convert from the displayed image: x * 1920 / imageWidth, y * 1080 / imageHeight. Use the displayed image dimensions, not the saved file dimensions.]"
+    },
+    {
+      "name": "dpr2-capped",
+      "geometry": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 2
+      },
+      "clickGeometry": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 2
+      },
+      "routePixels": {
+        "width": 1920,
+        "height": 1080
+      },
+      "deliveredPixels": {
+        "width": 1200,
+        "height": 675
+      },
+      "center": {
+        "x": 924,
+        "y": 525
+      },
+      "rawHit": "READY",
+      "converted": {
+        "x": 1478,
+        "y": 840
+      },
+      "convertedHit": "HIT",
+      "clicks": [
+        {
+          "x": 924,
+          "y": 525,
+          "target": "BODY",
+          "button": {
+            "x": 1400,
+            "y": 800,
+            "width": 160,
+            "height": 80,
+            "top": 800,
+            "right": 1560,
+            "bottom": 880,
+            "left": 1400
+          }
+        },
+        {
+          "x": 1478,
+          "y": 840,
+          "target": "target",
+          "button": {
+            "x": 1400,
+            "y": 800,
+            "width": 160,
+            "height": 80,
+            "top": 800,
+            "right": 1560,
+            "bottom": 880,
+            "left": 1400
+          }
+        }
+      ],
+      "modelCoordinateText": "[Image returned: 1200x675 pixels.]\n[Viewport: 1920x1080 CSS pixels. For clickCoords, convert from the displayed image: x * 1920 / imageWidth, y * 1080 / imageHeight. Use the displayed image dimensions, not the saved file dimensions.]"
+    },
+    {
+      "name": "dpr2-playwright-labels",
+      "geometry": {
+        "width": 1280,
+        "height": 720,
+        "dpr": 2
+      },
+      "clickGeometry": {
+        "width": 1280,
+        "height": 720,
+        "dpr": 2
+      },
+      "routePixels": {
+        "width": 2000,
+        "height": 1125
+      },
+      "deliveredPixels": {
+        "width": 1200,
+        "height": 675
+      },
+      "center": {
+        "x": 1086,
+        "y": 581
+      },
+      "rawHit": "READY",
+      "converted": {
+        "x": 1158,
+        "y": 620
+      },
+      "convertedHit": "HIT",
+      "clicks": [
+        {
+          "x": 1086,
+          "y": 581,
+          "target": "BODY",
+          "button": {
+            "x": 1120,
+            "y": 600,
+            "width": 80,
+            "height": 40,
+            "top": 600,
+            "right": 1200,
+            "bottom": 640,
+            "left": 1120
+          }
+        },
+        {
+          "x": 1158,
+          "y": 620,
+          "target": "target",
+          "button": {
+            "x": 1120,
+            "y": 600,
+            "width": 80,
+            "height": 40,
+            "top": 600,
+            "right": 1200,
+            "bottom": 640,
+            "left": 1120
+          }
+        },
+        {
+          "x": 1160,
+          "y": 620,
+          "target": "target",
+          "button": {
+            "x": 1120,
+            "y": 600,
+            "width": 80,
+            "height": 40,
+            "top": 600,
+            "right": 1200,
+            "bottom": 640,
+            "left": 1120
+          }
+        }
+      ],
+      "modelCoordinateText": "[Image returned: 1200x675 pixels.]\n[Viewport: 1280x720 CSS pixels. For clickCoords, convert from the displayed image: x * 1280 / imageWidth, y * 720 / imageHeight. Use the displayed image dimensions, not the saved file dimensions.]",
+      "savedImageAnnotations": [
+        {
+          "ref": "e1",
+          "number": 1,
+          "role": "button",
+          "name": "Target",
+          "box": {
+            "x": 1750,
+            "y": 938,
+            "width": 125,
+            "height": 63
+          }
+        }
+      ]
+    }
+  ]
+}
